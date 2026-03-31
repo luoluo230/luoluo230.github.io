@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>五子连珠 - 隐私权政策</title>
+  <meta name="description" content="《五子连珠》隐私权政策，说明幻想工匠如何收集、使用、存储、共享和保护用户数据，以及用户如何行使相关权利。" />
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: rgba(255,255,255,0.94);
+      --text: #1f2937;
+      --sub: #667085;
+      --line: #e5e7eb;
+      --primary: #2563eb;
+      --primary-2: #4f46e5;
+      --shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+      --radius: 18px;
+      --maxw: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      background:
+        radial-gradient(circle at top left, #dbeafe 0%, transparent 28%),
+        radial-gradient(circle at top right, #e0e7ff 0%, transparent 22%),
+        linear-gradient(180deg, #f8fbff 0%, #f3f6fb 100%);
+      line-height: 1.78;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      padding: 36px 32px;
+      color: #fff;
+      background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #4f46e5 100%);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.10);
+    }
+
+    .hero::before {
+      width: 260px;
+      height: 260px;
+      top: -70px;
+      right: -20px;
+    }
+
+    .hero::after {
+      width: 180px;
+      height: 180px;
+      right: 140px;
+      bottom: -80px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.22);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+      line-height: 1.25;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 860px;
+      font-size: 16px;
+      color: rgba(255,255,255,0.95);
+      position: relative;
+      z-index: 1;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .meta-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.85);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 20px;
+    }
+
+    .meta-card .label {
+      color: var(--sub);
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .meta-card .value {
+      font-size: 18px;
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.85);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      padding: 26px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(8px);
+    }
+
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 24px;
+      line-height: 1.35;
+    }
+
+    .card h3 {
+      margin: 24px 0 10px;
+      font-size: 18px;
+      line-height: 1.45;
+    }
+
+    .muted {
+      color: var(--sub);
+    }
+
+    .list {
+      padding-left: 20px;
+      margin: 10px 0 0;
+    }
+
+    .list li {
+      margin-bottom: 8px;
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #f8fbff;
+      border: 1px solid #dbeafe;
+      color: #1e3a8a;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--sub);
+      font-size: 14px;
+      padding: 12px 0 0;
+    }
+
+    @media (max-width: 860px) {
+      .meta,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 30px 22px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="badge">正式隐私权政策</div>
+      <h1>《五子连珠》隐私权政策</h1>
+      <p>
+        本隐私权政策说明幻想工匠在您使用《五子连珠》移动应用及相关服务过程中，
+        如何收集、使用、存储、共享、保护和删除与您有关的数据，以及您可如何行使相关权利。
+        请您在使用本应用前认真阅读本政策。
+      </p>
+    </section>
+
+    <section class="meta">
+      <div class="meta-card">
+        <div class="label">应用名称</div>
+        <div class="value">五子连珠</div>
+      </div>
+      <div class="meta-card">
+        <div class="label">开发者</div>
+        <div class="value">幻想工匠</div>
+      </div>
+      <div class="meta-card">
+        <div class="label">最后更新</div>
+        <div class="value">2026年3月31日</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>一、适用范围</h2>
+      <p>
+        本政策适用于《五子连珠》应用程序及与该应用直接相关的服务、功能、网页和支持页面。
+        本政策不适用于第三方独立提供的产品或服务。若您通过本应用使用第三方服务，
+        该第三方可能依据其自身隐私政策处理相关数据，建议您一并阅读相应条款。
+      </p>
+
+      <h3>我们处理数据的基本原则</h3>
+      <ul class="list">
+        <li>仅在实现应用功能、账号服务、云端存档、排行榜、远程配置、广告投放、统计分析、安全与合规所必需的范围内处理数据。</li>
+        <li>尽量减少不必要的数据收集，并采取合理的技术与管理措施保护数据安全。</li>
+        <li>当应用功能依赖第三方 SDK 或云服务时，我们会按照业务需要与相应服务提供方协作处理数据。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>二、我们可能收集和处理的数据类型</h2>
+
+      <h3>1. 账号与身份相关信息</h3>
+      <p>
+        当您使用应用内注册、登录、验证或账号管理功能时，我们可能收集和处理以下信息：
+      </p>
+      <ul class="list">
+        <li>用户名</li>
+        <li>玩家 ID、账号唯一标识符</li>
+        <li>登录状态信息、认证令牌、会话标识</li>
+        <li>与账号安全相关的必要记录，例如登录时间、登录状态、异常登录检测记录</li>
+      </ul>
+
+      <h3>2. 游戏进度与云端存档数据</h3>
+      <p>
+        当您使用云存档、数据同步、配置恢复或跨设备继续游戏等功能时，我们可能处理：
+      </p>
+      <ul class="list">
+        <li>游戏进度、关卡状态、对局结果</li>
+        <li>应用设置、偏好设置、功能开关状态</li>
+        <li>与游戏功能直接相关的存档数据</li>
+        <li>为恢复、同步或维护服务所必需的服务器端记录</li>
+      </ul>
+
+      <h3>3. 排行榜与竞技展示数据</h3>
+      <p>
+        当您使用排行榜、成绩展示或竞技功能时，我们可能处理：
+      </p>
+      <ul class="list">
+        <li>玩家昵称或账号展示名</li>
+        <li>分数、排名、战绩、更新时间</li>
+        <li>与排行榜功能相关的必要标识信息</li>
+      </ul>
+
+      <h3>4. 设备、网络与应用诊断信息</h3>
+      <p>
+        为保障服务运行、版本兼容性、安全检测和性能优化，我们可能处理：
+      </p>
+      <ul class="list">
+        <li>设备型号、操作系统版本、语言、地区、时区</li>
+        <li>应用版本号、SDK 版本、设备性能信息</li>
+        <li>设备标识符、应用实例标识符或其他必要标识信息（在法律允许和平台支持范围内）</li>
+        <li>网络状态、IP 地址推导出的粗略地区信息</li>
+        <li>诊断日志、性能监测记录、错误分析信息</li>
+      </ul>
+
+      <h3>5. 应用活动与统计分析数据</h3>
+      <p>
+        为了解功能使用情况、分析留存与稳定性、改进体验，我们可能处理：
+      </p>
+      <ul class="list">
+        <li>启动次数、会话时长、页面访问、按钮点击、功能使用记录</li>
+        <li>广告展示、广告点击、奖励广告领取结果等交互信息</li>
+        <li>自定义事件、行为统计与聚合分析数据</li>
+      </ul>
+
+      <h3>6. 广告相关数据</h3>
+      <p>
+        如果应用使用广告服务，我们或相关广告合作服务提供方可能处理部分广告展示和归因所需数据，
+        例如设备标识符、粗略位置信息、广告展示与点击事件、广告效果分析信息等。
+      </p>
+
+      <div class="note">
+        我们不会因为本政策未列明的目的而任意扩大数据处理范围。若未来数据处理方式发生重大变化，
+        我们将通过更新本政策或应用内适当方式向您说明。
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>三、我们如何收集数据</h2>
+      <ul class="list">
+        <li><strong>您主动提供：</strong>例如注册账号、填写用户名、提交账号删除申请时提供的信息。</li>
+        <li><strong>您使用应用时自动生成：</strong>例如游戏进度、使用日志、设备信息、诊断信息和分析事件。</li>
+        <li><strong>第三方服务提供方协助生成：</strong>例如认证服务、广告服务、统计分析、云存档、排行榜和远程配置服务在运行中产生的数据。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>四、我们如何使用您的数据</h2>
+      <div class="grid-2">
+        <div>
+          <h3>核心用途</h3>
+          <ul class="list">
+            <li>创建、登录和管理用户账号</li>
+            <li>保存与恢复游戏进度</li>
+            <li>提供排行榜、成绩展示和在线功能</li>
+            <li>下发远程配置、优化参数和活动策略</li>
+            <li>保障应用的正常运行、兼容性和稳定性</li>
+          </ul>
+        </div>
+        <div>
+          <h3>运营用途</h3>
+          <ul class="list">
+            <li>统计分析、性能优化和问题排查</li>
+            <li>进行安全防护、反作弊和风险控制</li>
+            <li>展示广告、衡量广告效果和改进商业化表现</li>
+            <li>响应用户咨询、删除申请或其他服务请求</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>五、我们可能与谁共享数据</h2>
+      <p>
+        为了提供应用功能和服务，我们可能在必要范围内与受托处理数据的第三方服务提供方共享相关数据。
+        这些第三方通常作为我们的技术服务提供方，按其服务需要处理与应用运行相关的信息。
+      </p>
+
+      <h3>可能涉及的服务类型</h3>
+      <ul class="list">
+        <li>用户认证与账号服务</li>
+        <li>云端存档与数据同步服务</li>
+        <li>排行榜与在线服务</li>
+        <li>远程配置与功能下发服务</li>
+        <li>统计分析服务</li>
+        <li>广告展示与广告效果衡量服务</li>
+      </ul>
+
+      <h3>当前应用涉及的主要第三方服务</h3>
+      <ul class="list">
+        <li>Unity Authentication</li>
+        <li>Unity Cloud Save</li>
+        <li>Unity Leaderboards</li>
+        <li>Unity Remote Config</li>
+        <li>Unity Analytics</li>
+        <li>Unity Ads</li>
+      </ul>
+
+      <p class="muted">
+        上述第三方服务可能依据其服务逻辑处理与应用运行相关的数据。我们建议您同时查阅相关服务提供方的隐私说明。
+      </p>
+
+      <h3>我们不会在以下情形之外随意共享数据</h3>
+      <ul class="list">
+        <li>获得您的明确授权或同意；</li>
+        <li>为实现应用核心功能所必需；</li>
+        <li>为履行法律法规义务、应对安全风险或处理争议所必需；</li>
+        <li>在业务重组、合并、收购等情形中，且会要求接收方继续受本政策约束。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>六、数据保留期限</h2>
+      <p>
+        我们将在实现本政策所述目的所必需的最短期限内保留您的数据，具体保留期限将根据数据类别、
+        业务场景、账号状态、法律义务、安全审计需求及争议处理需求综合确定。
+      </p>
+      <ul class="list">
+        <li>账号与云存档数据：通常在账号存续期间保留，以支持登录、同步、存档和恢复功能。</li>
+        <li>排行榜记录：在实现排行展示、赛季统计和争议处理所需期间内保留。</li>
+        <li>分析与诊断记录：通常按统计分析和稳定性优化所需期限保留。</li>
+        <li>删除账号后：我们会按删除流程删除或匿名化与该账号关联的数据；如因安全、反作弊、财务对账、审计或法律义务需要，部分数据可能在必要期限内继续保留。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>七、数据安全措施</h2>
+      <p>
+        我们采取合理的技术和管理措施保护数据安全，包括但不限于：
+      </p>
+      <ul class="list">
+        <li>使用安全连接传输数据</li>
+        <li>采用访问控制和权限管理机制</li>
+        <li>限制内部人员对数据的非必要访问</li>
+        <li>对关键服务进行日志记录、监控和异常排查</li>
+        <li>结合第三方云服务的安全能力进行运行保护</li>
+      </ul>
+      <p class="muted">
+        但请您理解，任何互联网传输和电子存储方式都不可能做到绝对安全。若发生可能影响您权益的安全事件，
+        我们将依据适用法律法规采取相应处置措施。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>八、您的权利与选择</h2>
+      <p>在适用法律允许的范围内，您可能享有以下权利：</p>
+      <ul class="list">
+        <li>查询、了解与您有关的数据处理情况</li>
+        <li>更正不准确或不完整的信息</li>
+        <li>删除账号及与账号关联的数据</li>
+        <li>请求停止某些不必要的数据处理</li>
+        <li>通过卸载应用、关闭部分系统权限或停止使用相关功能，减少部分数据处理行为</li>
+      </ul>
+
+      <h3>账号删除与数据删除</h3>
+      <p>
+        如果您希望删除账号及其相关数据，您可以通过以下方式提交申请：
+      </p>
+      <ul class="list">
+        <li>应用外删除入口：<a href="https://luoluo230.github.io/" target="_blank" rel="noopener">https://luoluo230.github.io/</a></li>
+        <li>如应用内提供删除入口，您也可以在应用内发起删除请求</li>
+      </ul>
+      <p class="muted">
+        我们在完成身份核验后，将在合理期限内处理您的删除请求。为防止误删、盗删或恶意删除，
+        我们可能要求您提供必要的账号识别信息。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>九、未成年人保护</h2>
+      <p>
+        《五子连珠》并非专门面向儿童设计。若您属于适用法律定义下的未成年人，
+        建议在监护人陪同下阅读并理解本政策，并在取得监护人同意后使用相关服务。
+      </p>
+      <p>
+        如果您是监护人，并认为未成年人在未经适当授权的情况下向我们提供了相关信息，
+        请通过本政策载明的联系方式与我们联系，我们将在核实后采取适当措施。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>十、跨境处理与第三方服务器</h2>
+      <p>
+        由于我们使用的部分云服务、统计分析服务、广告服务和相关技术基础设施可能部署在不同地区，
+        您的数据可能会被传输至您所在司法辖区之外的服务器或由境外服务提供方处理。
+        在此类情形下，我们会尽量要求相关服务提供方按照适用法律和合理安全标准处理数据。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>十一、本政策的更新</h2>
+      <p>
+        我们可能根据法律法规变化、业务调整、功能更新或服务合作变化对本政策进行修订。
+        更新后的版本将发布在本页面，并以新的“最后更新”日期生效。若变更对您的权益有重大影响，
+        我们将通过适当方式向您提示。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>十二、联系我们</h2>
+      <p>
+        如果您对本隐私权政策、数据处理方式、账号删除或其他隐私相关事项有任何疑问，
+        可通过以下方式联系我们：
+      </p>
+      <ul class="list">
+        <li>开发者：幻想工匠</li>
+        <li>联系邮箱：<a href="mailto:support@yourmail.com">support@yourmail.com</a></li>
+      </ul>
+      <p class="muted">
+        请将上方邮箱替换为您的真实对外支持邮箱后再上线。
+      </p>
+    </section>
+
+    <div class="footer">
+      © 2026 幻想工匠 · 五子连珠隐私权政策
+    </div>
+  </div>
+</body>
+</html>
